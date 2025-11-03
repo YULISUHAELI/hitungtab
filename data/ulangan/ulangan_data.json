@@ -1,0 +1,67 @@
+{
+  "ulangan": {
+    "UH": {
+      "nama": "Ulangan Harian",
+      "deskripsi": "Ulangan harian dilaksanakan setiap selesai satu bab materi",
+      "jadwal": [
+        {
+          "id": 1,
+          "materi": "Pengenalan Informatika",
+          "tanggal": "2025-11-08",
+          "durasi": "60 menit",
+          "status": "Selesai"
+        },
+        {
+          "id": 2,
+          "materi": "Berpikir Komputasional",
+          "tanggal": "2025-11-15",
+          "durasi": "60 menit",
+          "status": "Akan Datang"
+        }
+      ]
+    },
+    "PTS": {
+      "nama": "Penilaian Tengah Semester",
+      "deskripsi": "Ujian tengah semester mencakup materi dari awal semester hingga pertengahan",
+      "jadwal": [
+        {
+          "id": 1,
+          "periode": "Semester Ganjil 2025/2026",
+          "tanggal": "2025-12-05",
+          "durasi": "90 menit",
+          "materi_cakupan": "Bab 1-3",
+          "status": "Akan Datang"
+        }
+      ]
+    },
+    "PAS": {
+      "nama": "Penilaian Akhir Semester",
+      "deskripsi": "Ujian akhir semester mencakup seluruh materi dalam satu semester",
+      "jadwal": [
+        {
+          "id": 1,
+          "periode": "Semester Ganjil 2025/2026",
+          "tanggal": "2026-01-15",
+          "durasi": "120 menit",
+          "materi_cakupan": "Bab 1-6",
+          "status": "Akan Datang"
+        }
+      ]
+    },
+    "PAT": {
+      "nama": "Penilaian Akhir Tahun",
+      "deskripsi": "Ujian akhir tahun mencakup seluruh materi dalam satu tahun ajaran",
+      "jadwal": [
+        {
+          "id": 1,
+          "periode": "Tahun Ajaran 2025/2026",
+          "tanggal": "2026-06-10",
+          "durasi": "120 menit",
+          "materi_cakupan": "Semua Bab",
+          "status": "Akan Datang"
+        }
+      ]
+    }
+  },
+  "nilai_siswa": []
+}

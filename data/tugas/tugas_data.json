@@ -1,0 +1,37 @@
+{
+  "tugas": [
+    {
+      "id": 1,
+      "judul": "Tugas 1: Membuat Flowchart",
+      "deskripsi": "Buatlah flowchart untuk menghitung luas dan keliling persegi panjang",
+      "deadline": "2025-11-10",
+      "materi_terkait": "Algoritma dan Pemrograman",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "judul": "Tugas 2: Program Python Sederhana",
+      "deskripsi": "Buatlah program Python untuk menghitung nilai rata-rata dari 5 angka",
+      "deadline": "2025-11-15",
+      "materi_terkait": "Algoritma dan Pemrograman",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "judul": "Tugas 3: Analisis Topologi Jaringan",
+      "deskripsi": "Analisis kelebihan dan kekurangan dari berbagai topologi jaringan komputer",
+      "deadline": "2025-11-20",
+      "materi_terkait": "Jaringan Komputer dan Internet",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "judul": "Tugas 4: Query SQL",
+      "deskripsi": "Buatlah 10 query SQL untuk mengambil data dari database siswa",
+      "deadline": "2025-11-25",
+      "materi_terkait": "Basis Data",
+      "status": "Aktif"
+    }
+  ],
+  "submissions": []
+}

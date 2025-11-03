@@ -1,0 +1,70 @@
+{
+  "materi": [
+    {
+      "id": 1,
+      "judul": "Pengenalan Informatika",
+      "deskripsi": "Memahami konsep dasar informatika, sejarah komputer, dan perkembangan teknologi informasi",
+      "konten": [
+        "Definisi Informatika",
+        "Sejarah Perkembangan Komputer",
+        "Komponen Sistem Komputer",
+        "Peran Informatika dalam Kehidupan"
+      ]
+    },
+    {
+      "id": 2,
+      "judul": "Berpikir Komputasional",
+      "deskripsi": "Mempelajari cara berpikir sistematis untuk memecahkan masalah menggunakan konsep komputasi",
+      "konten": [
+        "Dekomposisi Masalah",
+        "Pengenalan Pola",
+        "Abstraksi",
+        "Algoritma dan Pemrograman"
+      ]
+    },
+    {
+      "id": 3,
+      "judul": "Algoritma dan Pemrograman",
+      "deskripsi": "Memahami konsep algoritma dan implementasinya dalam pemrograman",
+      "konten": [
+        "Pengertian Algoritma",
+        "Flowchart dan Pseudocode",
+        "Struktur Kontrol (Sequence, Selection, Iteration)",
+        "Pengenalan Bahasa Pemrograman Python"
+      ]
+    },
+    {
+      "id": 4,
+      "judul": "Struktur Data",
+      "deskripsi": "Mempelajari berbagai jenis struktur data dan penggunaannya",
+      "konten": [
+        "Array dan List",
+        "Stack dan Queue",
+        "Linked List",
+        "Tree dan Graph"
+      ]
+    },
+    {
+      "id": 5,
+      "judul": "Jaringan Komputer dan Internet",
+      "deskripsi": "Memahami konsep jaringan komputer, protokol, dan cara kerja internet",
+      "konten": [
+        "Topologi Jaringan",
+        "Model OSI dan TCP/IP",
+        "IP Address dan DNS",
+        "Keamanan Jaringan"
+      ]
+    },
+    {
+      "id": 6,
+      "judul": "Basis Data",
+      "deskripsi": "Mempelajari konsep database, SQL, dan manajemen data",
+      "konten": [
+        "Pengertian Database",
+        "Relational Database",
+        "SQL Dasar (SELECT, INSERT, UPDATE, DELETE)",
+        "Normalisasi Database"
+      ]
+    }
+  ]
+}
